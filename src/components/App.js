@@ -1,13 +1,16 @@
-
 import React from "react";
-import './../styles/App.css';
+import { AuthProvider } from "../context/AuthContext";
+import Auth from "./Auth";
 
-const App = () => {
+function App() {
   return (
-    <div>
-        {/* Do not remove the main div */}
-    </div>
-  )
+    <AuthProvider>
+      <div>
+        <h1>Click on the checkbox to get authenticated</h1>
+        <Auth />
+      </div>
+    </AuthProvider>
+  );
 }
 
-export default App
+export default App;
